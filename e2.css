@@ -1,0 +1,11 @@
+.highlight{
+    background-color: yellow;
+    font-weight: bold;
+}
+#special{
+    color: red;
+    text-decoration: underline;
+}
+.contanier p{
+    background-color: lightblue;
+}
